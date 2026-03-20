@@ -3,7 +3,7 @@ const cors = require('cors');
 const morgan = require('morgan');
 const path = require('path');
 const orderRoutes = require('./routes/orderRoutes');
-
+require('dotenv').config();
 const app = express();
 
 app.set('view engine', 'ejs');
